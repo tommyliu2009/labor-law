@@ -1,0 +1,61 @@
+# 勞動法規網
+
+> 台灣勞動法令白話整理（勞動基準法、最低工資、勞退、勞保、就保、職災保險、職業安全衛生、性別平等工作、勞資爭議、工會、大量解僱、就業服務）。每天比對全國法規資料庫、勞動部、勞保局與行政院公報；不提供個案法律意見，以法規原文及主管機關解釋為準。
+
+- 維護：仁禾管理顧問（tommyliu2009@gmail.com；LINE https://line.me/ti/p/~tommyliu2009）
+- 最低工資：現行每月 29,500 元、每小時 196 元；116 年 1 月 1 日起每月 30,900 元、每小時 205 元
+
+## 頁面
+
+- [勞動法規網：台灣勞動法令白話整理](https://web27.subsidyking.tw/)：用白話整理勞動基準法、最低工資、加班費、特休、資遣費、勞退、勞保、就保、職災、性別平等工作、職場霸凌與勞資爭議，每天比對全國法規資料庫與勞動部公告。
+- [工資與最低工資：什麼算工資、怎麼發、最低多少](https://web27.subsidyking.tw/wages.html)：勞動基準法的工資定義、全額直接給付、每月至少發兩次與明細，最低工資法的月薪與時薪、罰則，以及就業服務法的薪資揭示規定。
+- [工時、加班與休息：一天幾小時、加班上限、加班費](https://web27.subsidyking.tw/hours.html)：勞動基準法正常工時每日8小時每週40小時、加班一日連同正常工時不超過12小時、每月46小時（經同意54小時、每三個月138小時）、加班費加給比例、例假與休息日、補休與出勤紀錄。
+- [休假與請假：特休幾天、婚喪病事假怎麼請](https://web27.subsidyking.tw/leave.html)：勞動基準法特別休假天數表、未休特休折發工資，勞工請假規則婚假14日、喪假、普通傷病假、事假，全勤獎金與病假10日內不得不利處分，以及性別平等工作法的生理假與家庭照顧假。
+- [離職、資遣與解僱：誰可以終止契約、要預告多久、資遣費怎麼算](https://web27.subsidyking.tw/termination.html)：勞動基準法第11條資遣事由、第12條懲戒解僱、第14條勞工不經預告終止、第16條預告期間、資遣費舊制與勞工退休金條例新制，以及大量解僱勞工保護法。
+- [退休：什麼時候可以退、退休金怎麼算](https://web27.subsidyking.tw/retirement.html)：勞動基準法自請退休與強制退休條件、舊制退休金基數，勞工退休金條例雇主提繳不低於6%、勞工自提6%免稅、60歲請領月退或一次退休金。
+- [勞保、就保與職災保險：誰要保、給付有哪些](https://web27.subsidyking.tw/insurance.html)：勞工保險條例費率區間與老年給付、政府撥補與最後支付責任，就業保險法失業給付、眷屬加給與115年修正重點，勞工職業災害保險及保護法的強制投保與給付種類。
+- [性別平等工作：產假、陪產、育兒假與照顧](https://web27.subsidyking.tw/gender.html)：性別平等工作法115年修正前後對照：產假8週改14週、陪產檢及陪產假7日改14日、育兒留職停薪子女年齡放寬到8歲以下、育兒假60日、企業托兒支出200%減除，以及生理假、哺乳時間、減少工時。
+- [職業安全衛生與職場霸凌：雇主要做什麼、勞工怎麼申訴](https://web27.subsidyking.tw/safety.html)：職業安全衛生法雇主安全衛生設備義務，以及115年7月1日施行的職場霸凌防治新制：定義、10人以上申訴管道、30人以上防治規範、最高負責人霸凌向地方主管機關申訴與申訴期限。
+- [勞資爭議與工會：調解怎麼申請、工會有哪些](https://web27.subsidyking.tw/disputes.html)：勞資爭議處理法調解申請、調解人與調解委員會、調解成立效力，勞動事件法法院勞動調解，工會法工會類型與不當勞動行為。
+- [就業服務法：求職與僱用時不能做的事](https://web27.subsidyking.tw/employment.html)：就業服務法第5條禁止以種族、性別、年齡、婚姻、容貌、身心障礙等18款事由歧視，雇主不得扣留證件、收保證金，職缺經常性薪資未達4萬元應揭示薪資範圍。
+- [加班費與資遣費怎麼算：一步一步的範例](https://web27.subsidyking.tw/calculator.html)：依勞動基準法第24條與勞工退休金條例第12條，用平日每小時工資額240元與平均工資45,000元示範平日加班、休息日工作、新制與舊制資遣費、預告期間的計算方式。
+- [遇到勞資糾紛：申訴、調解與法院勞動調解的步驟](https://web27.subsidyking.tw/complaint.html)：勞動部1955專線、向勞務提供地直轄市或縣市主管機關申請勞資爭議調解、調解成立效力、法院勞動調解、職場霸凌申訴，以及要準備的出勤紀錄與工資明細。
+- [法規異動：最近修正、公布與施行日期](https://web27.subsidyking.tw/changes.html)：依全國法規資料庫沿革、行政院公報與勞動部新聞稿整理近期勞動法規修正：最低工資、性別平等工作法、就業保險法、勞工請假規則、職業安全衛生法、勞工保險條例等。
+- [勞動法規總覽：16 部法規的最新修正日期](https://web27.subsidyking.tw/laws.html)：勞動基準法、勞工請假規則、最低工資法、勞工退休金條例、勞工保險條例、就業保險法、勞工職業災害保險及保護法、職業安全衛生法、性別平等工作法、勞資爭議處理法、工會法、大量解僱勞工保護法、就業服務法、勞動事件法的最新修正日期與官方原文連結。
+- [常見問題](https://web27.subsidyking.tw/faq.html)：最低工資、加班上限、特休、婚假、資遣費、勞退、失業給付、產假新制、職場霸凌、勞資調解等常見問題的白話回答與法條依據。
+- [關於本站與免責聲明](https://web27.subsidyking.tw/about.html)：勞動法規網由仁禾管理顧問建置與維護，整理全國法規資料庫、勞動部、勞保局與行政院公報的官方資料，每天比對官方來源。
+
+## 官方來源
+
+- 勞動基準法（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030001
+- 勞動基準法施行細則（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030002
+- 勞工請假規則（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030006
+- 最低工資法（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030028
+- 勞工退休金條例（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030020
+- 勞工退休金條例施行細則（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030021
+- 勞工保險條例（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050001
+- 就業保險法（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050021
+- 勞工職業災害保險及保護法（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0050031
+- 職業安全衛生法（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0060001
+- 性別平等工作法（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0030014
+- 勞資爭議處理法（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0020007
+- 工會法（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0020001
+- 大量解僱勞工保護法（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0020012
+- 就業服務法（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=N0090001
+- 勞動事件法（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=B0010064
+- 勞動基準法沿革（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0030001
+- 勞工保險條例沿革（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050001
+- 就業保險法沿革（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0050021
+- 性別平等工作法沿革（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0030014
+- 職業安全衛生法沿革（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0060001
+- 就業服務法沿革（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0090001
+- 勞工退休金條例施行細則沿革（全國法規資料庫）：https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=N0030021
+- 勞動部新聞稿：116年1月1日起最低工資調整：https://www.mol.gov.tw/1607/1632/1633/99195/
+- 勞動部新聞稿：115年1月1日起最低工資調整：https://www.mol.gov.tw/1607/1632/1640/84947/
+- 行政院公報：勞動部公告修正最低工資，自116年1月1日生效：https://gazette.nat.gov.tw/egFront/detail.do?metaid=168943
+- 行政院公報：勞動部令修正勞工請假規則第2條、第12條：https://gazette.nat.gov.tw/egFront/detail.do?metaid=168612
+- 勞動部新聞稿：性別平等工作法與就業保險法修正案三讀通過：https://www.mol.gov.tw/1607/1632/1633/100107/
+- 行政院新聞：性別平等工作法及就業保險法新制配套：https://www.ey.gov.tw/Page/9277F759E41CCD91/719d0cf2-564f-4894-a0fd-31e12081cbe7
+- 勞動部勞工保險局：育嬰留職停薪津貼問答：https://www.bli.gov.tw/0109378.html
+- 勞動部新聞稿：職場霸凌防治新制子法及配套措施：https://www.mol.gov.tw/1607/1632/1633/93088/
+- 勞動部新聞稿列表（只比對法規相關標題）：https://www.mol.gov.tw/1607/1632/1633/
